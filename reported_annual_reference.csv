@@ -1,0 +1,2 @@
+method,hours,annual_objective,stage_time_s,minimum_thermal_reserve_mw,max_imbalance_mw,validated
+QFHN12_MOR_Quarter,8736,153915199.38394,218.136779,399.99999999999955,1.1368683772161603e-12,true

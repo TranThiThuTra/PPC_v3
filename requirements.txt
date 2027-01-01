@@ -1,0 +1,7 @@
+# Minimal dependencies, not a reproduction lockfile.
+numpy
+pandas
+scipy
+ipython
+ipykernel
+jupyterlab

@@ -1,0 +1,23 @@
+metric,value,unit
+completed_scenarios,100,count
+validated_scenarios,100,count
+ens_lower_bound_attained,100,count
+lolh_lower_bound_attained,100,count
+hours_per_scenario,8736,h
+seed,20261231,integer
+voll,10000,model cost units/MWh
+eens,171.98563,MWh/model year
+expected_lolh,3.13,h/model year
+lolp,0.03582875,percent
+capacity_only_eens_lower_bound,171.98563,MWh/model year
+eens_sample_standard_error,52.93956,MWh/model year
+lolh_sample_standard_error,0.694081,h/model year
+expected_operating_cost,158782115.48699,model cost units
+expected_shortage_cost,1719856.33800,model cost units
+expected_total_cost,160501971.82499,model cost units
+accumulated_scenario_time,839.219782,s
+batch_wall_time_excluding_already_completed_work,827.896195,s
+ed_cache_hits,2364554,count
+ed_cache_misses,212087,count
+ed_cache_maxsize,100000,count
+ed_cache_currsize,100000,count

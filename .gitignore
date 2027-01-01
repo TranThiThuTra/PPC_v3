@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# Generated artifacts; preserve locally or archive separately.
+QFHN12_MOR_Quarter_*.npz
+QFHN12_MOR_Quarter_*.csv
+PPC_v3_MC_*scenarios*.npz
+PPC_v3_MC_*scenarios*_summary.csv
+
+# Keep adapted data private unless redistribution rights are confirmed.
+data/RTS96_*.csv
+/RTS96_*.csv

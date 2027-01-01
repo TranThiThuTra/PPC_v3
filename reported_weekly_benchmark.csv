@@ -1,0 +1,3 @@
+method,holdout_weeks,aggregate_objective,reported_time_s,validated_schedules,solver_limit_s_per_week
+QFHN_refined,8,23499951.677989602,28.581029000109993,8,
+PyPSA_HiGHS,8,23238246.665576383,508.84473709983286,8,60

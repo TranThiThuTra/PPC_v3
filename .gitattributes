@@ -1,0 +1,3 @@
+# Preserve input bytes, including their original line endings.
+data/RTS96_*.csv -text
+*.ipynb -text

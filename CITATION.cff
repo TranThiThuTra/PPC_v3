@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite it and the original RTS-96 test system."
+title: "PPC v3 — Probabilistic Production Cost Simulation for Power System Planning"
+type: software
+authors:
+  - given-names: "Thi Thu Tra"
+    family-names: "Tran"
+version: "3"
+abstract: "Chronological hydrothermal production costing and sequential Monte Carlo resource adequacy simulation using QFHN-based reference recovery, analytical dispatch and scarcity-directed refinement."
+keywords:
+  - power system planning
+  - resource adequacy
+  - unit commitment
+  - hydrothermal scheduling
+  - Monte Carlo simulation
+license: MIT
